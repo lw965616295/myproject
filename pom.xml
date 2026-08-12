@@ -25,6 +25,7 @@
         <module>mqtt-demo</module>
         <module>algorithm</module>
         <module>document-resolver</module>
+        <module>jvm-demo</module>
     </modules>
     <dependencyManagement>
         <dependencies>
