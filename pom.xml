@@ -26,6 +26,7 @@
         <module>algorithm</module>
         <module>document-resolver</module>
         <module>jvm-demo</module>
+        <module>pic-game</module>
     </modules>
     <dependencyManagement>
         <dependencies>
