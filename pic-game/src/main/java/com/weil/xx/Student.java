@@ -9,7 +9,19 @@ package com.weil.xx;
  */
 public class Student {
    private String name;
-   private int age;
+   private Integer age;
+
+    public Student() {
+    }
+
+    public Student(String name, Integer age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    public static String getStr(){
+        return "aa";
+    }
 
     public String getName() {
         return name;
@@ -19,11 +31,11 @@ public class Student {
         this.name = name;
     }
 
-    public int getAge() {
+    public Integer getAge() {
         return age;
     }
 
-    public void setAge(int age) {
+    public void setAge(Integer age) {
         this.age = age;
     }
 }
