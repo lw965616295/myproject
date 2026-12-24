@@ -80,7 +80,15 @@ public class ThreadDemo {
 //        pool1.submit(new MyRun());
 
         // 操作系统最大线程数
-        System.out.println(Runtime.getRuntime().availableProcessors());
+//        System.out.println(Runtime.getRuntime().availableProcessors());
+
+        // 测试自定义线程池功能
+        MyThreadPool myThreadPool = new MyThreadPool(3);
+        for (int i = 0; i < 10; i++) {
+            myThreadPool.submit(() -> {
+                System.out.println(Thread.currentThread().getName() + "---执行任务");
+            });
+        }
 
     }
 
